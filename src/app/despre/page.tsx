@@ -3,9 +3,9 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import {
-    Phone, MapPin, Award, Heart, Clock, Users, Star,
+    Phone, Award, Heart, Clock, Users,
     Calendar, Shield, CheckCircle, BookOpen, Target,
-    Stethoscope, GraduationCap, Building2
+    GraduationCap, Building2
 } from 'lucide-react'
 import { Card, CardContent, CardHeader } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
@@ -169,9 +169,9 @@ export default function DesprePage() {
                             <Card className="bg-medical-primary-light border-l-4 border-medical-primary">
                                 <CardContent className="p-6">
                                     <Typography variant="body" color="medical-primary" className="italic text-lg leading-relaxed">
-                                        "Tot ceea ce am învățat, voi transforma într-o activitate complet devotată dumneavoastră,
+                                        &#34;Tot ceea ce am învățat, voi transforma într-o activitate complet devotată dumneavoastră,
                                         pacienților, astfel încât voi asculta atent și deschis problema pentru care vă adresați,
-                                        adoptând cu promptitudine și corectitudine tratamentul de care aveți nevoie."
+                                        adoptând cu promptitudine și corectitudine tratamentul de care aveți nevoie&#34;
                                     </Typography>
                                 </CardContent>
                             </Card>

@@ -284,7 +284,7 @@ export default async function MarturiiPage({
                                     color="medical-neutral"
                                     className="italic leading-relaxed group-hover:text-medical-neutral-dark transition-colors flex-grow line-clamp-6"
                                 >
-                                    "{testimonial.text}"
+                                    &#34;{testimonial.text}&#34;
                                 </Typography>
 
                                 <div className="mt-4 pt-4 border-t border-medical-neutral-light">
